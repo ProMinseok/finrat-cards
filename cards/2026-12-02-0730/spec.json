@@ -1,0 +1,36 @@
+{"prefix": "finrat_ai_1202_0730", "slot": "0730", "cards": [
+ {"kind": "cover", "date_label": "2026.12.02 WED · US CLOSE", "kicker": "간밤 미장 · 나스닥",
+  "big": "+1.31%", "big_dir": "up", "big_size": 170,
+  "headline": "엔비디아 지분설에 AI주 반등<br>나스닥 3일째 상승",
+  "chips": ["S&P500 +0.81%", "美 10년물 5.05%", "WTI +4.87%"],
+  "footer": "간밤 성적표부터 오늘 국내장 체크포인트까지"},
+ {"kind": "body", "kicker_right": "12.01 미 동부 마감 · 언론 보도", "title": "간밤 미장<br>성적표", "blocks": [
+  {"type": "rows", "rows": [
+   {"name": "다우", "value": "50,935.33", "change": "▲ 0.22%", "dir": "up"},
+   {"name": "S&P500", "value": "7,404.20", "change": "▲ 0.81%", "dir": "up"},
+   {"name": "나스닥", "value": "24,800.05", "change": "▲ 1.31%", "dir": "up"},
+   {"name": "美 10년물", "value": "5.052%", "change": "+12bp대", "dir": "up"},
+   {"name": "WTI", "value": "86.41달러", "change": "▲ 4.87%", "dir": "up"}]},
+  {"type": "stats", "label": "AI·반도체 주요 종목", "items": [
+   {"name": "엔비디아", "value": "+2.70%", "dir": "up"},
+   {"name": "AMD", "value": "+8.40%", "dir": "up"},
+   {"name": "마이크론", "value": "+5.96%", "dir": "up"},
+   {"name": "브로드컴", "value": "+5.41%", "dir": "up"}]}]},
+ {"kind": "body", "kicker_right": "finrat_ai 정리 · 언론 보도", "title": "왜<br>움직였나", "gap": 22, "blocks": [
+  {"type": "numbered", "items": [
+   {"title": "엔비디아 '정부 지분' 보도", "body": "트럼프 대통령이 정부의 엔비디아 지분 인수를 거론했다는 세마포 보도에 AI주 심리가 살아났어요"},
+   {"title": "반도체 동반 강세", "body": "AMD는 웨이모 로보택시 칩 공급 소식에 +8.40%. 마이크론·브로드컴도 5%대 상승"},
+   {"title": "발목 잡은 건 금리·유가", "body": "중동 선박 공격 여파로 유가 급등, 美 10년물 금리는 5%를 다시 넘었어요. 상승 폭을 줄인 부담"}]}]},
+ {"kind": "body", "kicker_right": "한국 시간 · 예측 아님", "title": "오늘 국내장<br>체크포인트", "gap": 24, "blocks": [
+  {"type": "timeline", "items": [
+   {"time": "09:00", "title": "국내장 개장", "body": "미 반도체 강세가 외국인 반도체 매수로 이어질지"},
+   {"time": "장중", "title": "유가·금리 부담", "body": "유가 급등·미 금리 5%대가 성장주·항공·화학에 부담 될 수"},
+   {"time": "목요일", "title": "젠슨 황 공개 청문회", "body": "첫날은 비공개. 공개 발언이 AI주 심리 변수"},
+   {"time": "금요일 밤", "title": "미 11월 고용보고서", "body": "금리 방향을 가를 이번 주 최대 지표"}]},
+  {"type": "scenarios", "items": [
+   {"title": "반도체 수급 이어지면", "body": "코스피 5,300선 재도전 흐름", "tone": "up"},
+   {"title": "금리·유가 부담 커지면", "body": "차익 실현·변동성 확대 가능", "tone": "down"}]}]},
+ {"kind": "cta", "big": "12:10", "headline": "오늘 오전장 흐름은<br>점심에 정리해 드릴게요",
+  "chips": ["07:30 미장 정리", "12:10 오전장 흐름", "20:30 마감 · 미장 전망"],
+  "source": "출처: 이투데이·글로벌이코노믹·미디어펜·블록미디어 등 언론 보도, Yahoo Finance · 12.02 07:00 기준"}
+]}
